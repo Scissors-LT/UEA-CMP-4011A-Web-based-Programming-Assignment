@@ -1,19 +1,25 @@
 body {
     font-family: sans-serif, arial;
+    font-size: 16px;
 }
 
 header {
     color: black;
     background-color: red;
     text-align: left;
-    height: 10px;
+    height: 100px;
+    padding: 20px;
 }
 
 header h1 {
-    line-height: 200%;
-    padding: 16px;
+    font-size: 40px;
 }
 
+nav{
+    border: red;
+    border-width: 2px;
+    border-style: solid;
+}
 nav ul {
     list-style: none;
     display: inline;
