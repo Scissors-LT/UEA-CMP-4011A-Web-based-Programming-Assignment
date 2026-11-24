@@ -27,3 +27,9 @@ nav ul {
 nav ul li {
     display: inline;
 }
+
+.outlined {
+    border: red;
+    border-width: 2px;
+    border-style: solid;
+}
