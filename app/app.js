@@ -14,14 +14,7 @@ app.get("/", (req, res) => {
     });
 });
 
-
-app.listen(port, () => {
-    console.log(`my app is listening on ${port}`);
-});
-
-
 // contact form stuff here
-
 app.post("/sign-up.html", (req, res)=>{
     // process form data here
     console.log(req.body);
@@ -29,6 +22,13 @@ app.post("/sign-up.html", (req, res)=>{
     const lastname = req.body.lastname
     const email = req.body.email;
     const comment = req.body.comment;
-    res.json({firstname:firstname, lastname:lastname, email:email});
+    // res.json({firstname:firstname, lastname:lastname, email:email});
+    res.redirect("/sign-up.html?thanks=1");
 
 });
+
+app.listen(port, () => {
+    console.log(`my app is listening on ${port}`);
+});
+
+
