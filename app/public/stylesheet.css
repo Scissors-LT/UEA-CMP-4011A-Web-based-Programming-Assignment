@@ -85,6 +85,129 @@ p {
     margin: 0px 50px 24px 50px;
 }
 
+.team-icon {
+    width: 250px;
+    height: 250px;
+    margin-bottom: 25px;
+}
+
+.team-member {
+    display: flex;
+    align-items: flex-start;
+    padding: 0 240px;
+}
+
+.team-text h3,
+.team-text p {
+    margin-top: 0;
+    margin-left: 20px;
+}
+
+.team-member-reverse {
+    display: flex;
+    padding: 0 200px;
+    flex-direction: row-reverse;
+}
+
+.team-member-reverse .team-text {
+    text-align: right;
+}
+
+.team-member-reverse .team-text h3,
+.team-member-reverse .team-text p {
+    margin-left: 0px;
+    margin-right: 20px;
+}
+
+main h3 {
+    text-align: center;
+    font-size: 40px;
+}
+
+#signup {
+    width: 80%;
+    margin: 0 auto;
+}
+
+#signup fieldset {
+    border: none;
+    padding: 0 300px;
+    margin: 0;
+}
+
+#signup label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 4px;
+    font-size: 18px;
+}
+
+#signup input,
+#signup textarea {
+    display: block;
+    width: 100%;
+    padding: 5px;
+    border: 1px solid black;
+}
+
+#signup p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#signup textarea {
+    height: 100px;
+    resize: none;
+}
+
+#submitButton {
+    display: block;
+    width: 240px;
+    padding: 5px;
+    font-size: 18px;
+    margin: 20px auto 0;
+}
+
+.video-block {
+    padding: 0 240px;
+}
+
+.video-block h3 {
+    margin: 0 0 10px 0;
+}
+
+.video-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.video-row p {
+    margin-left: 10px;
+}
+
+.image-block img {
+    width: 480px;
+    height: 300px;
+}
+
+.image-block {
+    padding: 0 60px;
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.image-text h3 {
+    margin-left: 10px;
+    margin-top: 0px;
+}
+
+.image-text p {
+    margin-left: 10px;
+    margin-top: -5px;
+}
+
 footer {
     background-color: #a5c2ad;
     padding: 20px 0px;

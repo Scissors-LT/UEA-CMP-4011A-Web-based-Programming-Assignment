@@ -35,22 +35,31 @@
 
 <body>
     <main>
-        <h3>Sign up/contact form</h3>
+
+        <h3>Contact Form</h3>
+
         <form id="signup" method="post">
             <fieldset>
-                <legend>Sign up</legend>
-                <label>First Name:*</label>
+
+                <label>*First Name:</label>
                 <input type="text" name="firstname">
-                <label>Last Name:*</label>
+
+                <label>*Last Name:</label>
                 <input type="text" name="lastname">
-                <label>Email Address:*</label>
+
+                <label>*Email Address:</label>
                 <input type="email" name="email">
+
                 <label>Comment:</label>
-                <input type="text" name="comment">
-                <button id="submitButton" type="submit" name="Message">send message</button>
-                <p>* Required Field</p>
+                <textarea name="comment" rows="3"></textarea>
+
+                <button id="submitButton" type="submit" name="Message">Send Message</button>
+
+                <p>*Required Field</p>
+
             </fieldset>
          </form>
+
     </main>
 </body>
 
