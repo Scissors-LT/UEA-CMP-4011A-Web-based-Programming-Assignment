@@ -6,8 +6,8 @@
     <title>Sustainability goals</title>
     <meta charset="UTF-8">
 
-    <script src="script/app.js" defer></script>
-    <link rel="stylesheet" href="stylesheet.css">
+    <script src="/script/app.js" defer></script>
+    <link rel="stylesheet" href="/stylesheet.css">
 </head>
 
 <header>
@@ -38,20 +38,21 @@
 
         <h3>Contact Form</h3>
 
-        <form id="signup" method="post">
-            <fieldset>
-
-                <label>*First Name:</label>
-                <input type="text" name="firstname">
+        <form id="signup" action="/sign-up" method="post" novalidate>
+            <fieldset> <!-- https://www.w3schools.com/tags/tag_label.asp -->
+                <!-- https://www.geeksforgeeks.org/html/how-to-validate-input-field-in-the-html-form/ form validation -->
+                
+                <label for="firstname">*First Name:</label>
+                <input type="text" name="firstname" id="firstname" placeholder="First Name" required minlength="2">
 
                 <label>*Last Name:</label>
-                <input type="text" name="lastname">
+                <input type="text" name="lastname" id="lastname" placeholder="Last Name" required minlength="2">
 
                 <label>*Email Address:</label>
-                <input type="email" name="email">
+                <input type="email" name="email" id="email" placeholder="Enter Email" required>
 
                 <label>Comment:</label>
-                <textarea name="comment" rows="3"></textarea>
+                <textarea name="comment" rows="3" id="comment"></textarea>
 
                 <button id="submitButton" type="submit" name="Message">Send Message</button>
 

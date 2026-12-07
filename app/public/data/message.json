@@ -1,0 +1,8 @@
+{
+    "firstname":"Please enter your first name (minimum 2 characters)",
+    "lastname":"please enter your last name (minimum 2 characters)",
+    "email":"please enter a valid email",
+    "thanks":"Thank you! we have recieved your information",
+    "comment":"comment too long. Please keep it under 500 characters",
+    "error":"Uh oh! something went wrong. please try again."
+}

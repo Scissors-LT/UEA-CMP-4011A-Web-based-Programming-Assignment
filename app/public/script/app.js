@@ -1,51 +1,53 @@
-let signup = document.querySelector('form');
-let myFirstName = document.querySelector('#firstname');
-let myLastname = document.querySelector('#lastname')
-
-
-// this bit based on code from the labs for the signup form
-if(signup){
-signup.addEventListener('submit', (e) => {
-    // e.preventDefault();
-    const formBody = {
-        firstname:myFirstName.value,
-        lastname:myLastname.Value,
-        email:myEmail.value,
-        comment:comment.value
-    };
-    const requestHeaders = {
-        "Content-Type": "application/json"
-    };
-
-    fetch('/contact', {
-        method: 'POST',
-        headers: requestHeaders,
-        body: JSON.stringify(formBody)
-    })
-        .then(response=> response.json())
-
-        .then((responsedata) => {
-            console.log(responsedata);
-            paraMessage.textContent=`Hi ${responsedata.firstname}, your message has been received, we will contact you at ${responsedata.email}`;
-        
-    });
-    
-    // message.textContent=`Hi ${myName.Value}, your message has been recieved, we will contact you at ${myEmail.value}`;
-    
-});
-}
-
-// this bit is where I am trying to get a thanks message to load after submitting form
+const signup = document.querySelector('#signup');
 const params = new URLSearchParams(window.location.search);
+let text = {}; // text loaded from json file
 
-if (params.get("thanks") === "1") {
-    console.log("thankspage")
-    const formfield = document.querySelector("fieldset");
+console.log('script loaded');
 
-    if (formfield){
-        const thanksmessage = document.createElement("p");
-        thanksmessage.textContent="Thank you!, we have recieved your information!";
-        formfield.append(thanksmessage);
+if(signup){
+    const fieldset = document.querySelector('fieldset'); // get the fieldset here do I dont have to spam document.queryselector each time I wanna get it
+    const message = document.createElement('p'); // make the <p> that my message is gonna show
+    message.id = 'message';
+    fieldset.append(message);
+
+    fetch('data/message.json') // load stuff from the json file
+        .then(response => response.json())
+        .then(data => {
+            text = data;
+
+            if (params.get('thanks') === '1') { // checking if the URL has the ?thanks=1 at the end
+                message.textContent = text.thanks;
+            }
+            else if (params.get('thanks') === '0'){
+                message.textContent = text.error;
+            }
+        });
+
+
+signup.addEventListener('submit', (e) => {
+    const firstname = document.querySelector('#firstname').value.trim(); // the trim bit removes spaces
+    const lastname = document.querySelector('#lastname').value.trim();
+    const email = document.querySelector('#email').value.trim();
+    const comment = document.querySelector('#comment').value;
+
+    // validating inputs now
+    if (firstname.length < 2){
+        e.preventDefault();
+        message.textContent = text.firstname;
+    }
+    else if (lastname.length < 2){
+        e.preventDefault();
+        message.textContent = text.lastname;
+    }
+    else if (!email.includes('@') || !email.includes('.')){ // I am really proud of fitting this in one line :D
+        e.preventDefault();
+        message.textContent = text.email; // who would have known that doing so much on logic and gates in electronic engineering A-level would pay off lol
+    }
+    else if (comment.length > 500){
+        e.preventDefault();
+        message.textContent = text.comment;
     }
 
+
+});
 }
