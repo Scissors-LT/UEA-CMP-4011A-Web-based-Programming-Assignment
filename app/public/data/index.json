@@ -87,6 +87,7 @@
             "videowidth": "480",
             "videoheight": "270",
             "videosource": "assets/climatevideo.mp4",
+            "videocontrols": "controls",
             "videotype": "video/mp4",
             "writing": " Goal 13 calls for urgent action to combat climate change and its impacts. Its targets focus on strengthening resilience and the ability to adapt to climate-related hazards, integrating climate measures into national and local policies and planning, and improving education and awareness on reducing emissions and adapting to change.\n Climate change affects food and water security, health, infrastructure and livelihoods. Local policy makers influence it through planning and building standards, public transport, energy use in public buildings, flood and heat preparedness, and community awareness programmes."
         },
@@ -96,6 +97,7 @@
             "videowidth": "480",
             "videoheight": "270",
             "videosource": "assets/educationvideo.mp4",
+            "videocontrols": "controls",
             "videotype": "video/mp4",
             "writing": "Goal 4 aims to ensure inclusive and equitable quality education and promote lifelong learning opportunities for all. It covers every stage of learning, from early childhood development and primary and secondary schooling to vocational training, higher education and adult learning.\n Its targets focus on free and fair access, real learning outcomes in basic skills such as reading and maths, equal access for girls and boys and for vulnerable groups, enough qualified teachers, and safe, well-equipped schools."
         }
