@@ -23,21 +23,21 @@
 
     [
         {
-            "goal": "Gender",
+            "goal": "Gender Equality",
             "icon": "assets/genderequality.png",
-            "alt":"PLACEHOLDER",
+            "alt":"Gender Equality SDG icon",
             "link": "gender-equality.html"
         },
         {
             "goal": "Climate Action",
             "icon": "assets/climateaction.png",
-            "alt": "PLACEHOLDER",
+            "alt": "Climate Action SDG icon",
             "link": "climate-action.html"
         },
         {
             "goal": "Quality Education",
             "icon": "assets/qualityeducation.png",
-            "alt": "PLACEHOLDER",
+            "alt": "Quality Education SDG icon",
             "link": "quality-education.html"
         }
     ],
@@ -50,15 +50,15 @@
     [
         {
             "src": "assets/home1.png",
-            "alt": "PLACEHOLDER"
+            "alt": "Gender Equality protest"
         },
         {
             "src": "assets/home2.png",
-            "alt": "PLACEHOLDER"
+            "alt": "University education image"
         },
         {
             "src": "assets/home3.png",
-            "alt": "PLACEHOLDER"
+            "alt": "Globe resting in green grass symbolising a healthy climate"
         }
     ],
 
@@ -106,21 +106,21 @@
             "id":"0",
             "title2": "Women's Leadership",
             "image2": "assets/equalitygoalpage.png",
-            "alt2": "PLACEHOLDER",
+            "alt2": "Women's leadership infographic",
             "writing2": "Women's representation in leadership has grown over the past decade, but it remains well short of the 50% that would mean parity. The share of women in parliamentary seats rose from 22.3% in 2015 to 27.4% in 2026. In local government, women's share increased from 33.9% in 2020 to 35.6% in 2025, a smaller gain over a shorter period. In managerial positions, the share rose from 26.9% in 2015 to 30.5% in 2025. Even the highest figure, local government, is still more than 14 percentage points below parity, and the other two are more than 20 points below. At the current pace of change, equal representation is decades away.\n For local policy makers, local government is both a place where women are better represented than in national politics and a place where policy can directly shape progress, through recruitment, candidate support, flexible working and leadership development."
         },
          {
             "id":"1",
             "title2": "Climate Disaster",
             "image2": "assets/climategoalpage.png",
-            "alt2": "PLACEHOLDER",
+            "alt2": "Climate risk infographic",
             "writing2": "Between 2015 and 2024, disaster-related mortality fell by nearly 65%, showing that preparation and response measures are saving lives. Over the same period, however, the number of people affected by disasters more than doubled, so the risks to communities are growing even as deaths decline.\n The icons in the infographic show the main hazards involved: wildfires, floods, storms and drought. The two trends together show that early warning systems, emergency planning and resilient infrastructure are working to reduce deaths, but they do not prevent the disruption to homes, livelihoods and services that disasters cause.\n For local policy makers, this points to investing in both preparedness and long-term adaptation, such as flood defences, heat plans, wildfire management and supportfor communities after a disaster, as well as emergency response."
         },
          {
             "id":"2",
             "title2": "Education Completion Rates",
             "image2": "assets/educationgoalpage.png",
-            "alt2": "PLACEHOLDER",
+            "alt2": "Education completion rate infographic",
             "writing2": "Global school completion rates rose between 2015 and 2024 at every level of education. Primary school completion increased from 85% to 88%, and lower secondary completion increased from 75% to 78%, each a gain of 3 percentage points. Upper secondary completion rose from 53% to 61%, the largest gain at 8 percentage points.\n Even so, progress has not been fast enough to reach everyone: in 2024, an estimated 273 million children and young people were still out of school. Completion also falls at each successive level, and only about six in ten young people finish upper secondary school, so the gap between starting and finishing education remains large. For local policy makers, this points to keeping children in school and supporting them through the later stages, as well as getting them enrolled."
         }
     ],
@@ -129,28 +129,28 @@
             "id":"0",
             "name":"Joseph",
             "picture_src": "assets/teammember.jpg",
-            "picture_alt": "PLACEHOLDER",
+            "picture_alt": "Team member icon",
             "duty": "Responsible for mobile CSS."
         },
         {
             "id":"1",
             "name":"Willow",
             "picture_src": "assets/teammember.jpg",
-            "picture_alt": "PLACEHOLDER",
+            "picture_alt": "Team member icon",
             "duty": "Responsible for HTML, form handling and web server. Created Trello board and created documentation/site guide. Contributed to assigning tasks."
         },
         {
             "id":"2",
             "name":"Adrian",
             "picture_src": "assets/teammember.jpg",
-            "picture_alt": "PLACEHOLDER",
+            "picture_alt": "Team member icon",
             "duty": "Responsible for CSS, HTML, and page content. Contributed to Trello board and assigning tasks."
         },
          {
             "id":"3",
             "name":"Desmond",
             "picture_src": "assets/teammember.jpg",
-            "picture_alt": "PLACEHOLDER",
+            "picture_alt": "Team member icon",
             "duty": "Responsible for JSON scripts."
         }
     ],
