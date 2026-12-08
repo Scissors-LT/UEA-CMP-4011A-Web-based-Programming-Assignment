@@ -47,10 +47,6 @@ app.post("/sign-up", (req, res)=>{
 
 });
 
-// I would have added the email thank you message with nodemailer or something if I had more time, 
-// but I have been too busy with other assignments and my group lowkey hasn't worked on anything for this assignment
-// - Willow
-
 app.listen(port, () => {
     console.log(`my app is listening on ${port}`);
 });
